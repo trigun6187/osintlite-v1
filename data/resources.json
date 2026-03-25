@@ -1,62 +1,68 @@
 [
     {
-        "name": "Social Media Analysis Tools",
-        "description": "A curated list of tools for analyzing social media activity and profiles.",
+        "name": "Social Media Profile Finder (Links)",
+        "description": "Links to various platforms to manually search for social media profiles.",
         "url": "#",
-        "categories": ["Social Media Analysis", "Public Records"]
+        "categories": ["People Search", "Social Media Recon"]
     },
     {
-        "name": "Intel Owl",
-        "description": "An open-source threat intelligence platform for analyzing security data.",
-        "url": "https://intelowl.toolforge.org/",
-        "categories": ["Public Records", "Security"]
+        "name": "LinkedIn Search",
+        "description": "Professional network for finding people's career information.",
+        "url": "https://www.linkedin.com/search/results/people/",
+        "categories": ["People Search", "Social Media Recon", "Professional"]
+    },
+    {
+        "name": "Twitter/X Search",
+        "description": "Search for individuals on Twitter/X.",
+        "url": "https://twitter.com/search-advanced",
+        "categories": ["People Search", "Social Media Recon"]
     },
     {
         "name": "Wayback Machine",
-        "description": "Archive of the World Wide Web, useful for viewing historical site versions.",
+        "description": "Archive of the World Wide Web, useful for viewing historical site versions that might contain personal information.",
         "url": "https://archive.org/web/",
-        "categories": ["Public Records", "Geolocation", "History"]
-    },
-    {
-        "name": "Hunter.io",
-        "description": "Find email addresses associated with a domain.",
-        "url": "https://hunter.io/",
-        "categories": ["Public Records", "Email Lookup"]
-    },
-    {
-        "name": "URLScan.io",
-        "description": "Scan and analyze websites by submitting URLs.",
-        "url": "https://urlscan.io/",
-        "categories": ["Geolocation", "Security", "Website Analysis"]
-    },
-    {
-        "name": "Shodan",
-        "description": "Search engine for Internet-connected devices.",
-        "url": "https://www.shodan.io/",
-        "categories": ["Security", "Device Search"]
+        "categories": ["Public Records", "History", "Website Analysis"]
     },
     {
         "name": "Have I Been Pwned?",
-        "description": "Check if your email or phone number has been compromised in data breaches.",
+        "description": "Check if an email or phone number has been compromised in data breaches, which might reveal associated accounts.",
         "url": "https://haveibeenpwned.com/",
-        "categories": ["Security", "Email Lookup", "Data Breaches"]
+        "categories": ["Data Breaches", "Email Lookup", "Security"]
+    },
+    {
+        "name": "Intel Owl",
+        "description": "Open-source platform for analyzing security data, including some public information.",
+        "url": "https://intelowl.toolforge.org/",
+        "categories": ["Public Records", "Security Analysis"]
     },
     {
         "name": "ViewDNS.info",
-        "description": "Free DNS lookup tools and IP address information.",
+        "description": "Free DNS lookup tools and IP address information, useful for basic network recon.",
         "url": "https://viewdns.info/",
-        "categories": ["Geolocation", "Network Analysis"]
+        "categories": ["Network Analysis", "Geolocation"]
     },
     {
         "name": "OSINT Framework",
-        "description": "A collection of OSINT tools and resources categorized for ease of use.",
+        "description": "A comprehensive collection of OSINT tools and resources, including many for people search.",
         "url": "https://osintframework.com/",
-        "categories": ["Social Media Analysis", "Public Records", "Geolocation", "Network Analysis", "All"]
+        "categories": ["People Search", "Social Media Recon", "Public Records", "Network Analysis", "All"]
     },
     {
-        "name": "Dark Web Search (Example)",
-        "description": "A (hypothetical) search engine for the dark web. Use with extreme caution and proper precautions.",
-        "url": "#dark-web-search-disclaimer",
-        "categories": ["Dark Web Monitoring"]
+        "name": "Pipl",
+        "description": "A powerful people search engine (often requires subscription for deep results).",
+        "url": "https://pipl.com/",
+        "categories": ["People Search", "Public Records", "Premium"]
+    },
+    {
+        "name": "Spokeo",
+        "description": "People search engine for finding contact information and online presence.",
+        "url": "https://www.spokeo.com/",
+        "categories": ["People Search", "Public Records", "Contact Info", "Premium"]
+    },
+    {
+        "name": "BeenVerified",
+        "description": "Background check service that aggregates public records (subscription-based).",
+        "url": "https://www.beenverified.com/",
+        "categories": ["People Search", "Public Records", "Background Check", "Premium"]
     }
 ]

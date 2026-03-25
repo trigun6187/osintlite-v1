@@ -1,4 +1,11 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // --- Versioning ---
+    const currentVersion = "1.1.0"; // Current version number
+    const versionNumberSpan = document.getElementById('version-number');
+    if (versionNumberSpan) {
+        versionNumberSpan.textContent = `(v${currentVersion})`;
+    }
+
     // --- Resource Directory ---
     const resourceSearchInput = document.getElementById('resource-search');
     const resourceCategoriesDiv = document.getElementById('resource-categories');
@@ -202,11 +209,47 @@ document.addEventListener('DOMContentLoaded', () => {
 
     passwordInput.addEventListener('input', checkPasswordStrength);
 
+    // --- Changelog ---
+    const changelogContentDiv = document.getElementById('changelog-content');
+
+    // Sample changelog entries (will be dynamically loaded or extended)
+    const changelogEntries = [
+        {
+            version: "1.1.0",
+            date: "2024-03-26",
+            changes: [
+                "Added version number display in header.",
+                "Implemented Changelog section with sample entry.",
+                "Refined OSINT resources for better 'People Search' relevance."
+            ]
+        },
+        {
+            version: "1.0.0",
+            date: "2024-03-25",
+            changes: [
+                "Initial release of OSINT Lite (static edition).",
+                "Included OSINT Resource Directory, Username Format Checker, Password Strength Checker, and Useful Links."
+            ]
+        }
+    ];
+
+    function renderChangelog() {
+        changelogContentDiv.innerHTML = ''; // Clear previous content
+        changelogEntries.forEach(entry => {
+            const entryDiv = document.createElement('div');
+            entryDiv.innerHTML = `
+                <h3>v${entry.version} (${entry.date})</h3>
+                <ul>
+                    ${entry.changes.map(change => `<li>${change}</li>`).join('')}
+                </ul>
+            `;
+            changelogContentDiv.appendChild(entryDiv);
+        });
+    }
+
     // --- Initial Load ---
     loadResources();
     loadUsernameRules();
+    renderChangelog(); // Render the changelog
 
-    // --- Useful Links Section (Placeholder) ---
-    // This section could also load links from a JSON file or be hardcoded.
-    // For now, we'll add some placeholder links manually in the HTML.
 });
