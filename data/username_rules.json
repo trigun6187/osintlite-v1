@@ -1,0 +1,27 @@
+{
+    "twitter": {
+        "maxLength": 15,
+        "minLength": 4,
+        "allowedCharsRegex": "^[a-zA-Z0-9_]+$"
+    },
+    "instagram": {
+        "maxLength": 30,
+        "minLength": 1,
+        "allowedCharsRegex": "^[a-zA-Z0-9._]+$"
+    },
+    "linkedin": {
+        "maxLength": 50,
+        "minLength": 3,
+        "allowedCharsRegex": "^[a-zA-Z0-9-]+$"
+    },
+    "github": {
+        "maxLength": 39,
+        "minLength": 1,
+        "allowedCharsRegex": "^[a-zA-Z0-9-]+$"
+    },
+    "reddit": {
+        "maxLength": 20,
+        "minLength": 3,
+        "allowedCharsRegex": "^[a-zA-Z0-9_-]+$"
+    }
+}

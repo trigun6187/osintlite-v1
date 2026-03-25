@@ -1,0 +1,188 @@
+/* Basic Reset & Body Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    padding: 1rem 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0 0;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #3498db;
+}
+
+/* Main Content Area */
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section {
+    background-color: #ffffff;
+    margin-bottom: 2rem;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #2c3e50;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+/* Input fields and selects */
+input[type="text"],
+input[type="password"],
+select {
+    width: calc(100% - 20px); /* Adjust for padding */
+    padding: 10px;
+    margin-bottom: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #3498db;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #2980b9;
+}
+
+/* Resource Directory Specifics */
+#resource-search {
+    width: calc(100% - 20px);
+    margin-bottom: 1rem;
+}
+
+#resource-categories {
+    margin-bottom: 1rem;
+}
+
+#resource-categories button,
+#resource-categories span {
+    background-color: #e0e0e0;
+    color: #333;
+    padding: 8px 15px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+    display: inline-block; /* Ensure buttons are treated as blocks */
+}
+
+#resource-categories button:hover,
+#resource-categories .active {
+    background-color: #3498db;
+    color: white;
+}
+
+#resource-list div {
+    border-bottom: 1px solid #eee;
+    padding: 1rem 0;
+}
+
+#resource-list div:last-child {
+    border-bottom: none;
+}
+
+#resource-list h3 {
+    margin: 0 0 0.5rem 0;
+    color: #3498db;
+}
+
+#resource-list p {
+    margin: 0 0 0.5rem 0;
+}
+
+#resource-list a {
+    color: #2980b9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#resource-list a:hover {
+    text-decoration: underline;
+}
+
+/* Username Checker Specifics */
+#username-checker select {
+    width: 100%;
+    margin-right: 10px;
+}
+
+#username-result {
+    margin-top: 1rem;
+    font-weight: bold;
+}
+
+/* Password Strength Specifics */
+#password-strength {
+    margin-top: 1rem;
+    font-weight: bold;
+    color: #e74c3c; /* Default to weak */
+}
+
+#password-strength.medium {
+    color: #f39c12;
+}
+
+#password-strength.strong {
+    color: #2ecc71;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+    background-color: #bdc3c7;
+    color: #2c3e50;
+    font-size: 0.9rem;
+}

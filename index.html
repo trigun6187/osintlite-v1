@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OSINT Lite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>OSINT Lite</h1>
+        <nav>
+            <ul>
+                <li><a href="#resources">OSINT Resources</a></li>
+                <li><a href="#username-checker">Username Checker</a></li>
+                <li><a href="#password-checker">Password Strength</a></li>
+                <li><a href="#links">Useful Links</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="resources">
+            <h2>OSINT Resource Directory</h2>
+            <input type="text" id="resource-search" placeholder="Search resources...">
+            <div id="resource-categories">
+                <!-- Category buttons will be generated here -->
+            </div>
+            <div id="resource-list">
+                <!-- Resources will be loaded here -->
+            </div>
+        </section>
+
+        <section id="username-checker">
+            <h2>Username Format Checker</h2>
+            <input type="text" id="username-input" placeholder="Enter username">
+            <select id="platform-select">
+                <option value="">Select Platform</option>
+                <!-- Platform options will be populated -->
+            </select>
+            <button id="check-username-btn">Check Format</button>
+            <p id="username-result"></p>
+        </section>
+
+        <section id="password-checker">
+            <h2>Password Strength Checker</h2>
+            <input type="password" id="password-input" placeholder="Enter password">
+            <p id="password-strength"></p>
+        </section>
+
+        <section id="links">
+            <h2>Useful Links</h2>
+            <p>Links will be displayed here, categorized.</p>
+            <!-- Links will be populated -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 OSINT Lite</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
